@@ -112,7 +112,7 @@ stages:
             parameters:
               keyvaultName: 'infra-vault-nonprod'
               keyvaultSecret: 'azure-devops-sp-token'
-              serviceConnection: 'DTS-HERITAGE-INTSVC-STG'
+              serviceConnection: 'DCD-CFT-Sandbox-WIF'
               overrideAction: ${{ parameters.overrideAction }}
 
   - ${{ each deployment in parameters.environment_components }}:
